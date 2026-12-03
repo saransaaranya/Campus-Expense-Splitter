@@ -1,0 +1,4 @@
+bin/
+*.class
+splitter_data.dat
+*_report.txt
